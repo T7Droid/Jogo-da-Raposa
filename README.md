@@ -29,7 +29,7 @@ Sua missão é **encontrar os 4 filhotes perdidos pelo vale e trazê-los de volt
 - **Tempo inicial**: você tem **3 minutos (`03:00`)** a partir do momento em que começa a se mover.
 - **Resgate dos filhotes**: ao se aproximar de um filhote perdido, ele passa a seguir você em formação — inclusive nadando pela lagoa se necessário. Leve-o até o anel verde da **Toca Segura** para deixá-lo protegido e ganhar **+20s** de bônus.
 - **Luzes da Floresta**: há **15 orbes dourados** espalhados pelas clareiras, colinas e lagoa. Cada luz coletada concede **+5s** extras no cronômetro.
-- **Faro da Raposa**: sempre que precisar de orientação, ative o faro para emitir um pulso e visualizar uma trilha mágica até o filhote perdido mais próximo (ou de volta à Toca Segura quando estiver guiando um filhote).
+- **Faro da Raposa**: sempre que precisar de orientação, ative o faro para emitir um pulso e visualizar uma trilha no ar até o filhote perdido mais próximo (ou de volta à Toca Segura quando estiver guiando um filhote).
 - **Recorde e modo livre**: ao salvar todos os filhotes a tempo, seu melhor tempo fica salvo no navegador (`localStorage`) e você pode continuar explorando livremente ou jogar novamente.
 
 ---
