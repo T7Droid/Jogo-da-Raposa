@@ -7,6 +7,8 @@
 
 Um jogo 3D de exploração, aventura e resgate desenvolvido diretamente para o navegador, onde você controla uma raposa por um vale natural com colinas, floresta, trilhas e uma lagoa navegável.
 
+[![Jogar Agora](https://img.shields.io/badge/%F0%9F%A6%8A_JOGAR_AGORA-Abrir_no_Navegador-ff8826?style=for-the-badge)](https://t7droid.github.io/Jogo-da-Raposa/)
+
 ---
 
 ## Sobre o Projeto
@@ -151,5 +153,7 @@ npm run preview
 ---
 
 ## 🌐 Publicação no GitHub Pages
+
+O jogo está publicado e acessível online em: **https://t7droid.github.io/Jogo-da-Raposa/**
 
 O projeto já está configurado com `base: './'` em `vite.config.js` e inclui o workflow em `.github/workflows/deploy.yml` para deploy automático na pasta `dist/` a cada `push` na branch `main`. Para ativar no GitHub, acesse **Settings → Pages** e selecione **GitHub Actions** como fonte de publicação.
